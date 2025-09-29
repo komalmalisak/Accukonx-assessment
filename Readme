@@ -1,0 +1,17 @@
+# Pentesting Report - www.itsecgames.com
+
+This repository contains the detailed penetration testing report conducted on www.itsecgames.com.
+
+Scope  
+- Web application analysis  
+- Vulnerability identification including Reflected XSS, header information disclosure, etc.
+
+Contents  
+- `report.pdf` - Full detailed report  
+- `screenshots/` - Attack and testing screenshots  
+- `videos/` - Demo videos of exploits  
+- `additional_files/` - Miscellaneous supporting files
+
+Please review the documents and folders for comprehensive understanding of the vulnerabilities and suggested mitigations.
+
+Thank you.
